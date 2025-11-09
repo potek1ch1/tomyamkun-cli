@@ -1,0 +1,17 @@
+title = "TomYam Configuration"
+version = "1.0.0"
+debug = true
+
+[database]
+host = "localhost"
+port = 5432
+name = "tomyam_db"
+
+[server]
+host = "0.0.0.0"
+port = 8080
+workers = 4
+
+[features]
+package = { name = "myapp", version = "0.1.0", authors = ["Taro", "Jiro"] }
+enabled = ["auth", "logging", "metrics"]
